@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+.DS_Store
+
+# Если используете yarn, можете раскомментировать следующую строку:
+# package-lock.json
